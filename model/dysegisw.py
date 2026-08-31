@@ -137,7 +137,7 @@ class DySample(nn.Module):
         coords_h = torch.arange(height, device=x.device, dtype=x.dtype) + 0.5
         coords_w = torch.arange(width, device=x.device, dtype=x.dtype) + 0.5
         coords = torch.stack(torch.meshgrid([coords_w, coords_h], indexing="ij")).transpose(1, 2)
-        coords = coords.unsqueeze(0).unsqueeze(0)
+        coords = coords.unsqueeze(1).unsqueeze(0)
         normalizer = x.new_tensor([width, height]).reshape(1, 2, 1, 1, 1)
         coords = 2 * (coords + offset) / normalizer - 1
         coords = F.pixel_shuffle(coords.reshape(batch, -1, height, width), self.scale)
