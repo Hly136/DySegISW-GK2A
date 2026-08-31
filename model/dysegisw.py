@@ -1,9 +1,5 @@
 """DySegISW for spatio-temporal ISW segmentation.
 
-This public implementation contains TDAM (the original Stage I), ASAM,
-a SegFormer-B2 encoder, a fine-structure reconstruction decoder, and DySample.
-It intentionally does not include TDAM Stage II.
-
 Input:  ``(B, T, 1, H, W)`` grayscale image sequences.
 Output: ``(B, T, num_classes, H, W)`` logits.
 """

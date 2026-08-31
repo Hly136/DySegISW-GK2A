@@ -1,19 +1,12 @@
 # DySegISW-GK2A
 
-Public model implementation and five small GK2A internal solitary wave (ISW)
-segmentation examples for the DySegISW study.
+Codes and of dataset examples for the manuscript "DySegISW: A temporal deep learning framework for the dynamic segmentation of internal solitary waves from geostationary satellite imagery" by Huang et. al under reviewed on journal "ISPRS Journal of Photogrammetry and Remote Sensing".
 
 ## Scope
 
 `model/dysegisw.py` is a standalone PyTorch implementation of DySegISW.  It
-contains TDAM (the original first-stage temporal-difference module), ASAM,
-SegFormer-B2, the fine-structure reconstruction decoder, and DySample.  TDAM
-Stage II is deliberately not included in this public release.
+contains TDAM, ASAM, SegFormer-B2, the fine-structure reconstruction decoder, and DySample.
 
-The full dataset, annotations, training/evaluation pipeline, experimental
-splits, and trained weights are not distributed because of data-use
-restrictions.  The included examples are intended to document the array format
-and label convention.
 
 ## Installation and model use
 
@@ -42,21 +35,14 @@ Each sea has one matched image and mask sequence.  Images are `float32` and
 masks are `uint8`, both stored as NumPy arrays with shape `(T, 512, 512)`.
 Mask values greater than zero identify ISW crest-line pixels.
 
-| Sea | File | Image shape | Mask shape |
-| --- | --- | --- | --- |
-| Banda | `20200214_banda_a3_0240_18.npy` | `(18, 512, 512)` | `(18, 512, 512)` |
-| Celebes | `20200310_celebes_a1_0300_18.npy` | `(18, 512, 512)` | `(18, 512, 512)` |
-| Lombok | `20200116_lombok_a1_0330_19.npy` | `(19, 512, 512)` | `(19, 512, 512)` |
-| Molucca | `20200919_molucca_a1_0240_20.npy` | `(20, 512, 512)` | `(20, 512, 512)` |
-| Sulu | `20200314_sulu_a1_0300_19.npy` | `(19, 512, 512)` | `(19, 512, 512)` |
 
 For example, load a matched pair with:
 
 ```python
 import numpy as np
 
-image = np.load("dataset/banda/images/20200214_banda_a3_0240_18.npy")
-mask = np.load("dataset/banda/masks/20200214_banda_a3_0240_18.npy")
+image = np.load("dataset/images/20230420_sulu_a1_0340_15.npy")
+mask = np.load("dataset/masks/20230420_sulu_a1_0340_15.npy")
 ```
 
 ## Citation
