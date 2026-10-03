@@ -41,8 +41,8 @@ For example, load a matched pair with:
 ```python
 import numpy as np
 
-image = np.load("dataset/images/20230420_sulu_a1_0340_15.npy")
-mask = np.load("dataset/masks/20230420_sulu_a1_0340_15.npy")
+image = np.load("dataset/images/sulu.npy")
+mask = np.load("dataset/masks/sulu.npy")
 ```
 
 ## Citation
