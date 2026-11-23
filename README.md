@@ -1,6 +1,6 @@
 # DySegISW-GK2A
 
-Codes and of dataset examples for the manuscript "DySegISW: A temporal deep learning framework for the dynamic segmentation of internal solitary waves from geostationary satellite imagery" by Huang et. al under reviewed on journal "ISPRS Journal of Photogrammetry and Remote Sensing".
+Codes and of dataset examples for the article "DySegISW: A temporal deep learning framework for the dynamic segmentation of internal solitary waves from geostationary satellite imagery" by Huang et. al published on journal "ISPRS Journal of Photogrammetry and Remote Sensing".
 
 ## Scope
 
@@ -47,5 +47,7 @@ mask = np.load("dataset/masks/sulu.npy")
 
 ## Citation
 
-Please cite the associated DySegISW manuscript when using this code or the
-example data.  Full bibliographic metadata will be added on publication.
+Please cite the DySegISW when using this code or the
+example data.
+
+Huang, L., Han, H., Yang, J., & Chai, Y. (2027). DySegISW: A temporal deep learning framework for the dynamic segmentation of internal solitary waves from geostationary satellite imagery. ISPRS Journal of Photogrammetry and Remote Sensing, 243, 427–447. https://doi.org/10.1016/j.isprsjprs.2026.11.014
